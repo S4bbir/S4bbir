@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.gif" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.gif" />
-    <img alt="Sabbir Hossan — Artificial Intelligence, Data Science, Web & Extensions" src="./assets/banner-dark.gif" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img alt="Sabbir Hossan — Artificial Intelligence, Data Science, Web & Extensions" src="./assets/header-dark.svg" width="100%" />
   </picture>
 </div>
 
