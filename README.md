@@ -53,10 +53,11 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>✍️ <a href="https://github.com/S4bbir/SorWrite">SorWrite</a></h3>
-      <p>Modern academic writing assistant designed to help students and researchers brainstorm, outline, and refine their work.</p>
+      <h3>🎬 <a href="https://github.com/S4bbir/Sightline">Sightline — Cinema Studio</a></h3>
+      <p>Manifest V3 YouTube enhancer with a frosted-glass UI, Chrome Side Panel, Audio/Video Studio, A–B Loop Studio, and Subscription Tabs Organizer.</p>
       <p>
-        <code>Web</code> <code>CSS</code> <code>Writing</code>
+        <code>JavaScript</code> <code>HTML</code> <code>CSS</code> ·
+        <a href="https://chromewebstore.google.com/detail/sightline-%E2%80%94-cinema-studio/kecgohgkchdekmblejkgdnammhdjcgab"><strong>Chrome Web Store ↗</strong></a>
       </p>
     </td>
   </tr>
