@@ -1,10 +1,17 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="Sabbir Hossan — Artificial Intelligence, Data Science, Web & Extensions" src="./assets/header-dark.svg" width="100%" />
-  </picture>
-</div>
+<table width="100%">
+  <tr>
+    <td width="73%" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+        <img alt="Sabbir Hossan — Artificial Intelligence, Data Science, Web & Extensions" src="./assets/header-dark.svg" width="100%" />
+      </picture>
+    </td>
+    <td width="27%" align="center" valign="middle">
+      <img src="./assets/coding-cat.gif" alt="Furiously coding cat" width="190" />
+    </td>
+  </tr>
+</table>
 
 <br />
 
