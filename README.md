@@ -62,9 +62,9 @@ CS student exploring AI & Data Science, building web apps and handy browser tool
 
 ### `02` · Stack & Currently Working On
 
-<table width="100%">
+<table>
   <tr>
-    <td width="64%" valign="top">
+    <td width="560" valign="top">
       <p><strong>AI &amp; Data</strong><br />
       <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
       <img src="https://img.shields.io/badge/scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
@@ -87,7 +87,7 @@ CS student exploring AI & Data Science, building web apps and handy browser tool
       <img src="https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
       <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" /></p>
     </td>
-    <td width="36%" valign="top">
+    <td width="360" valign="top">
       <p><code>LIVE</code> &nbsp;<strong>Currently Working On</strong></p>
       <!-- CURRENTLY_WORKING:START -->
       <p><strong>Claude-Update-</strong><br /><a href="https://github.com/S4bbir/Claude-Update-"><img align="right" src="https://img.shields.io/badge/GitHub_%E2%86%97-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="GitHub" /></a><sub><code>Repo</code> · Dec 22</sub></p>
