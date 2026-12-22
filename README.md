@@ -90,8 +90,8 @@ CS student exploring AI & Data Science, building web apps and handy browser tool
     <td width="36%" valign="top">
       <p><code>LIVE</code> &nbsp;<strong>Currently Working On</strong></p>
       <!-- CURRENTLY_WORKING:START -->
-      <p><a href="https://github.com/S4bbir/Claude-Update-"><img align="right" src="https://img.shields.io/badge/GitHub_%E2%86%97-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="GitHub" /></a><strong>Claude-Update-</strong><br /><sub><code>Repo</code> · Dec 22</sub></p>
-      <p><a href="https://github.com/S4bbir/bangladesh-hotel-bookings-pds"><img align="right" src="https://img.shields.io/badge/GitHub_%E2%86%97-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="GitHub" /></a><strong>bangladesh-hotel-bookings-pds</strong><br /><sub><code>Jupyter Notebook</code> · Dec 22</sub></p>
+      <p><strong>Claude-Update-</strong><br /><sub><code>Repo</code> · Dec 22</sub><br /><a href="https://github.com/S4bbir/Claude-Update-"><img src="https://img.shields.io/badge/GitHub_%E2%86%97-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="GitHub" /></a></p>
+      <p><strong>bangladesh-hotel-bookings-pds</strong><br /><sub><code>Jupyter Notebook</code> · Dec 22</sub><br /><a href="https://github.com/S4bbir/bangladesh-hotel-bookings-pds"><img src="https://img.shields.io/badge/GitHub_%E2%86%97-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="GitHub" /></a></p>
       <!-- CURRENTLY_WORKING:END -->
     </td>
   </tr>
