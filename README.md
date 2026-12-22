@@ -19,11 +19,11 @@ Computer Science student exploring Artificial Intelligence, Data Science, and AI
 ### `01` · Selected Work
 
 | # | Project | Notes | Link |
-| :--- | :--- | :--- | ---: |
-| `01` | [**Sightline — Cinema Studio**](https://github.com/S4bbir/Sightline) | Manifest V3 YouTube enhancer with frosted-glass UI, Chrome Side Panel, 3-band Audio EQ, A–B Loop Studio & Subscription Tabs. | [Chrome Store ↗](https://chromewebstore.google.com/detail/sightline-%E2%80%94-cinema-studio/kecgohgkchdekmblejkgdnammhdjcgab) |
-| `02` | [**Bangladesh Hotel Analytics**](https://github.com/S4bbir/bangladesh-hotel-bookings-pds) | End-to-end data science analysis and interactive TypeScript dashboard for Bangladesh hotel bookings. | [Live Demo ↗](https://bangladesh-hotel-analytics.vercel.app) |
-| `03` | [**Tabio**](https://github.com/S4bbir/Tabio) | Customizable new-tab shortcut launcher with quick links, themes, groups, instant search, layout controls & backup. | [Chrome Store ↗](https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech) |
-| `04` | [**rEFInd-lotm**](https://github.com/S4bbir/rEFInd-lotm) | *Lord of the Mysteries* inspired custom theme for the rEFInd UEFI boot manager. | [Repository ↗](https://github.com/S4bbir/rEFInd-lotm) |
+| :--- | :--- | :--- | :---: |
+| `01` | [**Sightline — Cinema Studio**](https://github.com/S4bbir/Sightline) | Manifest V3 YouTube enhancer with frosted-glass UI, Chrome Side Panel, 3-band Audio EQ, A–B Loop Studio & Subscription Tabs. | [![Chrome Store](https://img.shields.io/badge/Chrome_Store-161B22?style=flat-square&logo=googlechrome&logoColor=4285F4)](https://chromewebstore.google.com/detail/sightline-%E2%80%94-cinema-studio/kecgohgkchdekmblejkgdnammhdjcgab) |
+| `02` | [**Bangladesh Hotel Analytics**](https://github.com/S4bbir/bangladesh-hotel-bookings-pds) | End-to-end data science analysis and interactive TypeScript dashboard for Bangladesh hotel bookings. | [![Live Demo](https://img.shields.io/badge/Live_Demo-161B22?style=flat-square&logo=vercel&logoColor=FFFFFF)](https://bangladesh-hotel-analytics.vercel.app) |
+| `03` | [**Tabio**](https://github.com/S4bbir/Tabio) | Customizable new-tab shortcut launcher with quick links, themes, groups, instant search, layout controls & backup. | [![Chrome Store](https://img.shields.io/badge/Chrome_Store-161B22?style=flat-square&logo=googlechrome&logoColor=4285F4)](https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech) |
+| `04` | [**rEFInd-lotm**](https://github.com/S4bbir/rEFInd-lotm) | *Lord of the Mysteries* inspired custom theme for the rEFInd UEFI boot manager. | [![Repository](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=E6EDF3)](https://github.com/S4bbir/rEFInd-lotm) |
 
 ---
 
