@@ -60,10 +60,39 @@ CS student exploring AI & Data Science, building web apps and handy browser tool
 
 ---
 
-### `02` · Stack
+### `02` · Stack & Currently Working On
 
-| Domain | Technologies |
-| :--- | :--- |
-| **AI & Data** | ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB) ![scikit-learn](https://img.shields.io/badge/scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![Pandas](https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=E2E8F0) ![Jupyter](https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter&logoColor=F37626) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-161B22?style=flat-square&logo=huggingface&logoColor=FFD21E) ![Kaggle](https://img.shields.io/badge/Kaggle-161B22?style=flat-square&logo=kaggle&logoColor=20BEFF) |
-| **Web & UI** | ![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF) ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6) ![Vercel](https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=FFFFFF) |
-| **Systems** | ![C++](https://img.shields.io/badge/C++-161B22?style=flat-square&logo=cplusplus&logoColor=00599C) ![C](https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=A8B9CC) ![C#](https://img.shields.io/badge/C%23-161B22?style=flat-square&logo=dotnet&logoColor=A78BFA) ![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00) ![PHP](https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=777BB4) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) |
+<table width="100%">
+  <tr>
+    <td width="64%" valign="top">
+      <p><strong>AI &amp; Data</strong><br />
+      <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
+      <img src="https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=E2E8F0" alt="Pandas" />
+      <img src="https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter&logoColor=F37626" alt="Jupyter" />
+      <img src="https://img.shields.io/badge/Hugging_Face-161B22?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+      <img src="https://img.shields.io/badge/Kaggle-161B22?style=flat-square&logo=kaggle&logoColor=20BEFF" alt="Kaggle" /></p>
+      <p><strong>Web &amp; UI</strong><br />
+      <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+      <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=1572B6" alt="CSS3" />
+      <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel" /></p>
+      <p><strong>Systems</strong><br />
+      <img src="https://img.shields.io/badge/C++-161B22?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++" />
+      <img src="https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" />
+      <img src="https://img.shields.io/badge/C%23-161B22?style=flat-square&logo=dotnet&logoColor=A78BFA" alt="C#" />
+      <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
+      <img src="https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
+      <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" /></p>
+    </td>
+    <td width="36%" valign="top">
+      <p><code>LIVE</code> &nbsp;<strong>Currently Working On</strong></p>
+      <!-- CURRENTLY_WORKING:START -->
+      <p><strong><a href="https://github.com/S4bbir/Claude-Update-">Claude-Update-</a></strong><br /><sub>Active development</sub><br /><sub><code>Repo</code> · Updated Dec 22</sub></p>
+      <p><strong><a href="https://github.com/S4bbir/bangladesh-hotel-bookings-pds">bangladesh-hotel-bookings-pds</a></strong><br /><sub>Bangladesh Hotel Bookings Analytics — Programming for Data Science F</sub><br /><sub><code>Jupyter Notebook</code> · Updated Dec 22</sub></p>
+      <!-- CURRENTLY_WORKING:END -->
+    </td>
+  </tr>
+</table>
