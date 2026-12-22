@@ -37,7 +37,8 @@
       <h3>🧭 <a href="https://github.com/S4bbir/Tabio">Tabio</a></h3>
       <p>Customizable new-tab shortcut launcher featuring quick links, themes, groups, search, layout controls, and backup support.</p>
       <p>
-        <code>JavaScript</code> <code>HTML</code> <code>CSS</code>
+        <code>JavaScript</code> <code>HTML</code> <code>CSS</code> ·
+        <a href="https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech"><strong>Chrome Web Store ↗</strong></a>
       </p>
     </td>
   </tr>
