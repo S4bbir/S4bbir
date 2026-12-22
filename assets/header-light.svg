@@ -1,0 +1,60 @@
+<svg width="860" height="210" viewBox="0 0 860 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dots-light" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#D0D7DE" fill-opacity="0.85" />
+    </pattern>
+    <linearGradient id="accent-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0969DA" />
+      <stop offset="100%" stop-color="#8250DF" />
+    </linearGradient>
+    <radialGradient id="glow-light" cx="85%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Base Card -->
+  <rect x="0.75" y="0.75" width="858.5" height="208.5" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5" />
+  <rect x="1" y="1" width="858" height="208" rx="14" fill="url(#dots-light)" />
+  <rect x="1" y="1" width="858" height="208" rx="14" fill="url(#glow-light)" />
+
+  <!-- Minimal Geometric Neural/Orbital Motif (Right) -->
+  <g transform="translate(725, 105)" opacity="0.9">
+    <circle cx="0" cy="0" r="56" stroke="#D0D7DE" stroke-width="1" stroke-dasharray="3 5" />
+    <circle cx="0" cy="0" r="36" stroke="url(#accent-light)" stroke-width="1.4" opacity="0.85" />
+    <ellipse cx="0" cy="0" rx="54" ry="20" transform="rotate(-24)" stroke="#0969DA" stroke-width="1" opacity="0.35" />
+    <circle cx="0" cy="0" r="6" fill="url(#accent-light)" />
+    <circle cx="36" cy="0" r="3.5" fill="#0969DA" />
+    <circle cx="-26" cy="-25" r="2.8" fill="#8250DF" />
+    <circle cx="-18" cy="31" r="2.5" fill="#1A7F37" />
+  </g>
+
+  <!-- Top Terminal Eyebrow -->
+  <g transform="translate(42, 46)">
+    <circle cx="5" cy="-4" r="3.5" fill="#1A7F37" />
+    <text x="18" y="0" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.06em">
+      s4bbir@github  ~  whoami
+    </text>
+  </g>
+
+  <!-- Name -->
+  <text x="42" y="106" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.02em">
+    Sabbir Hossan
+  </text>
+
+  <!-- Subtitle -->
+  <text x="42" y="138" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">
+    Artificial Intelligence  ·  Data Science  ·  Web &amp; Extensions
+  </text>
+
+  <!-- Bottom Subtle Signature -->
+  <g transform="translate(42, 174)">
+    <rect x="0" y="-14" width="118" height="22" rx="11" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+    <text x="14" y="1" fill="#24292F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+      mood: potato
+    </text>
+    <text x="134" y="1" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+      //  cs student · building practical tools
+    </text>
+  </g>
+</svg>
