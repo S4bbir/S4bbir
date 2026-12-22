@@ -14,7 +14,7 @@
 
 ### 🧑‍💻 About Me
 
-- 🎓 Computer Science student exploring **Data Science**, **Web Development**, and **UI-focused tools**
+- 🎓 Computer Science student exploring **Artificial Intelligence**, **Data Science**, and **AI-powered web tools**
 - 🛠️ I enjoy building practical projects — from **analytics dashboards** and **browser launchers** to **UEFI boot themes**
 - 🌱 Currently diving deeper into **Python data workflows**, **TypeScript**, and modern web architecture
 - 🥔 *Mood: Potato*
