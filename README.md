@@ -18,7 +18,7 @@
 
 <br />
 
-Computer Science student exploring **Artificial Intelligence**, **Data Science**, and **AI-powered web tools** — turning experiments into fast, practical software. *Mood: Potato.*
+Computer Science student exploring **Artificial Intelligence**, **Data Science**, and **AI-powered web tools** — turning experiments into fast, practical software.
 
 <br />
 
