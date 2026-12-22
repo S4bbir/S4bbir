@@ -19,12 +19,32 @@ CS student exploring AI & Data Science, building web apps and handy browser tool
 
 ### `01` · Selected Work
 
-| # | Project | Notes | Link |
-| :--- | :--- | :--- | ---: |
-| `01` | [**Sightline — Cinema Studio**](https://github.com/S4bbir/Sightline) | Manifest V3 YouTube enhancer with frosted-glass UI, Chrome Side Panel, 3-band Audio EQ, A–B Loop Studio & Subscription Tabs. | [Chrome Store ↗](https://chromewebstore.google.com/detail/sightline-%E2%80%94-cinema-studio/kecgohgkchdekmblejkgdnammhdjcgab) |
-| `02` | [**Bangladesh Hotel Analytics**](https://github.com/S4bbir/bangladesh-hotel-bookings-pds) | End-to-end data science analysis and interactive TypeScript dashboard for Bangladesh hotel bookings. | [Live Demo ↗](https://bangladesh-hotel-analytics.vercel.app) |
-| `03` | [**Tabio**](https://github.com/S4bbir/Tabio) | Customizable new-tab shortcut launcher with quick links, themes, groups, instant search, layout controls & backup. | [Chrome Store ↗](https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech) |
-| `04` | [**rEFInd-lotm**](https://github.com/S4bbir/rEFInd-lotm) | *Lord of the Mysteries* inspired custom theme for the rEFInd UEFI boot manager. | [Repository ↗](https://github.com/S4bbir/rEFInd-lotm) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>01</code> &nbsp;<strong><a href="https://github.com/S4bbir/Sightline">Sightline — Cinema Studio</a></strong></p>
+      <p>Manifest V3 YouTube enhancer with frosted-glass UI, Chrome Side Panel, 3-band Audio EQ, A–B Loop Studio &amp; Subscription Tabs.</p>
+      <p><sub><code>JavaScript</code> <code>Chrome MV3</code> <code>CSS</code> &nbsp;·&nbsp; <a href="https://chromewebstore.google.com/detail/sightline-%E2%80%94-cinema-studio/kecgohgkchdekmblejkgdnammhdjcgab"><strong>Chrome&nbsp;Store&nbsp;↗</strong></a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><code>02</code> &nbsp;<strong><a href="https://github.com/S4bbir/bangladesh-hotel-bookings-pds">Bangladesh Hotel Analytics</a></strong></p>
+      <p>End-to-end data science analysis and interactive TypeScript dashboard for Bangladesh hotel bookings.</p>
+      <p><sub><code>Python</code> <code>Pandas</code> <code>TypeScript</code> &nbsp;·&nbsp; <a href="https://bangladesh-hotel-analytics.vercel.app"><strong>Live&nbsp;Demo&nbsp;↗</strong></a></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>03</code> &nbsp;<strong><a href="https://github.com/S4bbir/Tabio">Tabio</a></strong></p>
+      <p>Customizable new-tab shortcut launcher with quick links, themes, groups, instant search, layout controls &amp; backup.</p>
+      <p><sub><code>JavaScript</code> <code>HTML</code> <code>CSS</code> &nbsp;·&nbsp; <a href="https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech"><strong>Chrome&nbsp;Store&nbsp;↗</strong></a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><code>04</code> &nbsp;<strong><a href="https://github.com/S4bbir/rEFInd-lotm">rEFInd-lotm</a></strong></p>
+      <p><em>Lord of the Mysteries</em> inspired custom theme for the rEFInd UEFI boot manager.</p>
+      <p><sub><code>rEFInd</code> <code>UEFI</code> <code>Linux</code> &nbsp;·&nbsp; <a href="https://github.com/S4bbir/rEFInd-lotm"><strong>Repository&nbsp;↗</strong></a></sub></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
