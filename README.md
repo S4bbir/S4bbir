@@ -1,4 +1,4 @@
-<img align="right" src="./assets/coding-cat.gif" alt="Furiously coding cat" width="185" />
+<img align="right" src="./assets/funny.gif" alt="Vibe" width="185" />
 
 ### Sabbir Hossan
 
