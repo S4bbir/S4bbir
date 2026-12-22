@@ -41,10 +41,7 @@ jobs:
 
               const rows = active.map(r => {
                 const lang = r.language ? `<code>${r.language}</code>` : `<code>Repo</code>`;
-                const desc = r.description
-                  ? r.description.replace(/</g, "&lt;").replace(/>/g, "&gt;").slice(0, 68)
-                  : "Active development";
-                return `<p><strong><a href="${r.html_url}">${r.name}</a></strong><br /><sub>${desc}</sub><br /><sub>${lang} · Updated ${fmtDate(r.pushed_at)}</sub></p>`;
+                return `<p><a href="${r.html_url}"><img align="right" src="https://img.shields.io/badge/GitHub_%E2%86%97-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="GitHub" /></a><strong>${r.name}</strong><br /><sub>${lang} · ${fmtDate(r.pushed_at)}</sub></p>`;
               }).join("\n      ");
 
               const readme = fs.readFileSync("README.md", "utf8");
