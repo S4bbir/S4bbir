@@ -1,0 +1,64 @@
+name: Update Currently Working On
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest active repos and update README
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            async function main() {
+              const res = await fetch("https://api.github.com/users/S4bbir/repos?sort=pushed&per_page=10", {
+                headers: {
+                  "User-Agent": "S4bbir-readme-updater",
+                  "Authorization": "Bearer " + process.env.GH_TOKEN
+                }
+              });
+              if (!res.ok) throw new Error("GitHub API error: " + res.status);
+              const repos = await res.json();
+              const active = repos
+                .filter(r => !r.fork && !r.private && r.name.toLowerCase() !== "s4bbir")
+                .slice(0, 2);
+
+              const fmtDate = (iso) => {
+                const d = new Date(iso);
+                return d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+              };
+
+              const rows = active.map(r => {
+                const lang = r.language ? `<code>${r.language}</code>` : `<code>Repo</code>`;
+                const desc = r.description
+                  ? r.description.replace(/</g, "&lt;").replace(/>/g, "&gt;").slice(0, 68)
+                  : "Active development";
+                return `<p><strong><a href="${r.html_url}">${r.name}</a></strong><br /><sub>${desc}</sub><br /><sub>${lang} · Updated ${fmtDate(r.pushed_at)}</sub></p>`;
+              }).join("\n      ");
+
+              const readme = fs.readFileSync("README.md", "utf8");
+              const start = "<!-- CURRENTLY_WORKING:START -->";
+              const end = "<!-- CURRENTLY_WORKING:END -->";
+              const regex = new RegExp(`${start}[\\s\\S]*?${end}`);
+              const updated = readme.replace(regex, `${start}\n      ${rows}\n      ${end}`);
+              fs.writeFileSync("README.md", updated, "utf8");
+            }
+            main().catch(err => { console.error(err); process.exit(1); });
+          '
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet README.md || (git add README.md && git commit -m "chore: update currently working on projects" && git push)
