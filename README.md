@@ -22,11 +22,11 @@ CS student exploring AI & Data Science, building web apps and handy browser tool
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><code>01</code> &nbsp;<strong><a href="https://github.com/S4bbir/Sightline">Sightline — Cinema Studio</a></strong></p>
-      <p>Manifest V3 YouTube enhancer with frosted-glass UI, Chrome Side Panel, 3-band Audio EQ, A–B Loop Studio &amp; Subscription Tabs.</p>
+      <p><code>01</code> &nbsp;<strong><a href="https://github.com/S4bbir/Weather-Data-Processing-Project">Weather Data Processing</a></strong></p>
+      <p>End-to-end weather &amp; air quality analytics pipeline across 12 cities, built with Microsoft Fabric, Python &amp; SQL.</p>
       <p>
-        <a href="https://chromewebstore.google.com/detail/sightline-%E2%80%94-cinema-studio/kecgohgkchdekmblejkgdnammhdjcgab"><img align="right" src="https://img.shields.io/badge/Chrome_Store_%E2%86%97-161B22?style=flat-square&logo=googlechrome&logoColor=4285F4" alt="Chrome Store" /></a>
-        <sub><code>JavaScript</code> <code>Chrome MV3</code> <code>CSS</code></sub>
+        <a href="https://s4bbir.github.io/Weather-Data-Processing-Project/"><img align="right" src="https://img.shields.io/badge/Live_Demo_%E2%86%97-161B22?style=flat-square&logo=githubpages&logoColor=FFFFFF" alt="Live Demo" /></a>
+        <sub><code>Python</code> <code>SQL</code> <code>Microsoft Fabric</code></sub>
       </p>
     </td>
     <td width="50%" valign="top">
