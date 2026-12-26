@@ -80,11 +80,10 @@ CS student exploring AI & Data Science, building web apps and handy browser tool
       <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=1572B6" alt="CSS3" />
       <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel" /></p>
       <p><strong>Systems</strong><br />
+      <img src="https://img.shields.io/badge/Rust-161B22?style=flat-square&logo=rust&logoColor=DEA584" alt="Rust" />
       <img src="https://img.shields.io/badge/C++-161B22?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++" />
       <img src="https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" />
       <img src="https://img.shields.io/badge/C%23-161B22?style=flat-square&logo=dotnet&logoColor=A78BFA" alt="C#" />
-      <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
-      <img src="https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
       <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" /></p>
     </td>
     <td width="360" valign="top">
