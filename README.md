@@ -19,47 +19,13 @@ CS student exploring AI & Data Science, building web apps and handy browser tool
 
 ### `01` · Selected Work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><code>01</code> &nbsp;<strong><a href="https://github.com/S4bbir/Weather-Data-Processing-Project">Weather Data Processing</a></strong></p>
-      <p>End-to-end weather &amp; air quality analytics pipeline across 12 cities, built with Microsoft Fabric, Python &amp; SQL.</p>
-      <p>
-        <a href="https://s4bbir.github.io/Weather-Data-Processing-Project/"><img align="right" src="https://img.shields.io/badge/Live_Demo_%E2%86%97-21262D?style=flat-square&logo=github&logoColor=E6EDF3" alt="Live Demo" /></a>
-        <sub><code>Python</code> <code>SQL</code> <code>Fabric</code></sub>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p><code>02</code> &nbsp;<strong><a href="https://github.com/S4bbir/bangladesh-hotel-bookings-pds">Bangladesh Hotel Analytics</a></strong></p>
-      <p>End-to-end data science analysis and interactive TypeScript dashboard for Bangladesh hotel bookings.</p>
-      <p>
-        <a href="https://bangladesh-hotel-analytics.vercel.app"><img align="right" src="https://img.shields.io/badge/Live_Demo_%E2%86%97-21262D?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Live Demo" /></a>
-        <sub><code>Python</code> <code>Pandas</code> <code>TypeScript</code></sub>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><code>03</code> &nbsp;<strong><a href="https://github.com/S4bbir/Tabio">Tabio</a></strong></p>
-      <p>Customizable new-tab shortcut launcher with quick links, themes, groups, instant search &amp; backup support.</p>
-      <p>
-        <a href="https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech"><img align="right" src="https://img.shields.io/badge/Chrome_Store_%E2%86%97-21262D?style=flat-square&logo=googlechrome&logoColor=4285F4" alt="Chrome Store" /></a>
-        <sub><code>JavaScript</code> <code>HTML</code> <code>CSS</code></sub>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p>
-        <a href="https://www.supportkori.com/s4bbir"><img align="right" src="https://img.shields.io/badge/Sponsor-21262D?style=flat-square&logo=githubsponsors&logoColor=EA4AAA" alt="Sponsor" /></a>
-        <code>04</code> &nbsp;<strong><a href="https://github.com/S4bbir/GMatrix">GMatrix</a></strong>
-      </p>
-      <p>Control centre for ASUS gaming laptops in Rust — power modes, fan curves, GPU switching &amp; Aura lighting.</p>
-      <p>
-        <a href="https://github.com/S4bbir/GMatrix"><img align="right" src="https://img.shields.io/badge/GitHub_%E2%86%97-21262D?style=flat-square&logo=github&logoColor=E6EDF3" alt="Repository" /></a>
-        <sub><code>Rust</code> <code>Windows</code> <code>Hardware</code></sub>
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://s4bbir.github.io/Weather-Data-Processing-Project/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-01-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-01-light.svg" /><img src="./assets/cards/card-01-dark.svg" alt="Weather Data Processing" width="48.5%" /></picture></a>&nbsp;&nbsp;<a href="https://bangladesh-hotel-analytics.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-02-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-02-light.svg" /><img src="./assets/cards/card-02-dark.svg" alt="Bangladesh Hotel Analytics" width="48.5%" /></picture></a><br /><a href="https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-03-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-03-light.svg" /><img src="./assets/cards/card-03-dark.svg" alt="Tabio" width="48.5%" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/S4bbir/GMatrix"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-04-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-04-light.svg" /><img src="./assets/cards/card-04-dark.svg" alt="GMatrix" width="48.5%" /></picture></a>
+</p>
+
+<p align="right">
+  <sub>Source: <a href="https://github.com/S4bbir/Weather-Data-Processing-Project">01</a> · <a href="https://github.com/S4bbir/bangladesh-hotel-bookings-pds">02</a> · <a href="https://github.com/S4bbir/Tabio">03</a> · <a href="https://github.com/S4bbir/GMatrix">04</a> &nbsp;|&nbsp; <a href="https://www.supportkori.com/s4bbir">♥ Support GMatrix</a></sub>
+</p>
 
 ---
 
