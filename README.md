@@ -19,13 +19,29 @@ CS student exploring AI & Data Science, building web apps and handy browser tool
 
 ### `01` · Selected Work
 
-<p align="center">
-  <a href="https://s4bbir.github.io/Weather-Data-Processing-Project/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-01-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-01-light.svg" /><img src="./assets/cards/card-01-dark.svg" alt="Weather Data Processing" width="48.5%" /></picture></a>&nbsp;&nbsp;<a href="https://bangladesh-hotel-analytics.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-02-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-02-light.svg" /><img src="./assets/cards/card-02-dark.svg" alt="Bangladesh Hotel Analytics" width="48.5%" /></picture></a><br /><a href="https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-03-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-03-light.svg" /><img src="./assets/cards/card-03-dark.svg" alt="Tabio" width="48.5%" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/S4bbir/GMatrix"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/card-04-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/card-04-light.svg" /><img src="./assets/cards/card-04-dark.svg" alt="GMatrix" width="48.5%" /></picture></a>
-</p>
+> **`01`** &nbsp; [**Weather Data Processing**](https://github.com/S4bbir/Weather-Data-Processing-Project) &nbsp;·&nbsp; `Python` `SQL` `Fabric`
+>
+> End-to-end weather & air quality analytics pipeline across 12 cities, built with Microsoft Fabric, Python & SQL.
+>
+> [![Live Demo](https://img.shields.io/badge/Live_Demo_%E2%86%97-21262D?style=flat-square&logo=github&logoColor=E6EDF3)](https://s4bbir.github.io/Weather-Data-Processing-Project/) [![Source](https://img.shields.io/badge/Source-161B22?style=flat-square&logo=github&logoColor=8B949E)](https://github.com/S4bbir/Weather-Data-Processing-Project)
 
-<p align="right">
-  <sub>Source: <a href="https://github.com/S4bbir/Weather-Data-Processing-Project">01</a> · <a href="https://github.com/S4bbir/bangladesh-hotel-bookings-pds">02</a> · <a href="https://github.com/S4bbir/Tabio">03</a> · <a href="https://github.com/S4bbir/GMatrix">04</a> &nbsp;|&nbsp; <a href="https://www.supportkori.com/s4bbir">♥ Support GMatrix</a></sub>
-</p>
+> **`02`** &nbsp; [**Bangladesh Hotel Analytics**](https://github.com/S4bbir/bangladesh-hotel-bookings-pds) &nbsp;·&nbsp; `Python` `Pandas` `TypeScript`
+>
+> End-to-end data science analysis and interactive TypeScript dashboard for Bangladesh hotel bookings.
+>
+> [![Live Demo](https://img.shields.io/badge/Live_Demo_%E2%86%97-21262D?style=flat-square&logo=vercel&logoColor=FFFFFF)](https://bangladesh-hotel-analytics.vercel.app) [![Source](https://img.shields.io/badge/Source-161B22?style=flat-square&logo=github&logoColor=8B949E)](https://github.com/S4bbir/bangladesh-hotel-bookings-pds)
+
+> **`03`** &nbsp; [**Tabio**](https://github.com/S4bbir/Tabio) &nbsp;·&nbsp; `JavaScript` `HTML` `CSS`
+>
+> Customizable new-tab shortcut launcher with quick links, themes, groups, instant search & backup support.
+>
+> [![Chrome Store](https://img.shields.io/badge/Chrome_Store_%E2%86%97-21262D?style=flat-square&logo=googlechrome&logoColor=4285F4)](https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech) [![Source](https://img.shields.io/badge/Source-161B22?style=flat-square&logo=github&logoColor=8B949E)](https://github.com/S4bbir/Tabio)
+
+> **`04`** &nbsp; [**GMatrix**](https://github.com/S4bbir/GMatrix) &nbsp;·&nbsp; `Rust` `Windows` `Hardware`
+>
+> Control centre for ASUS gaming laptops in Rust — power modes, fan curves, GPU switching & Aura lighting.
+>
+> [![GitHub](https://img.shields.io/badge/GitHub_%E2%86%97-21262D?style=flat-square&logo=github&logoColor=E6EDF3)](https://github.com/S4bbir/GMatrix) [![Sponsor](https://img.shields.io/badge/Sponsor-21262D?style=flat-square&logo=githubsponsors&logoColor=EA4AAA)](https://www.supportkori.com/s4bbir)
 
 ---
 
