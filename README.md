@@ -25,15 +25,15 @@ CS student exploring AI & Data Science, building web apps and handy browser tool
       <p><code>01</code> &nbsp;<strong><a href="https://github.com/S4bbir/Weather-Data-Processing-Project">Weather Data Processing</a></strong></p>
       <p>End-to-end weather &amp; air quality analytics pipeline across 12 cities, built with Microsoft Fabric, Python &amp; SQL.</p>
       <p>
-        <a href="https://s4bbir.github.io/Weather-Data-Processing-Project/"><img align="right" src="https://img.shields.io/badge/Live_Demo_%E2%86%97-161B22?style=flat-square&logo=githubpages&logoColor=FFFFFF" alt="Live Demo" /></a>
-        <sub><code>Python</code> <code>SQL</code> <code>Microsoft Fabric</code></sub>
+        <a href="https://s4bbir.github.io/Weather-Data-Processing-Project/"><img align="right" src="https://img.shields.io/badge/Live_Demo_%E2%86%97-21262D?style=flat-square&logo=github&logoColor=E6EDF3" alt="Live Demo" /></a>
+        <sub><code>Python</code> <code>SQL</code> <code>Fabric</code></sub>
       </p>
     </td>
     <td width="50%" valign="top">
       <p><code>02</code> &nbsp;<strong><a href="https://github.com/S4bbir/bangladesh-hotel-bookings-pds">Bangladesh Hotel Analytics</a></strong></p>
       <p>End-to-end data science analysis and interactive TypeScript dashboard for Bangladesh hotel bookings.</p>
       <p>
-        <a href="https://bangladesh-hotel-analytics.vercel.app"><img align="right" src="https://img.shields.io/badge/Live_Demo_%E2%86%97-161B22?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Live Demo" /></a>
+        <a href="https://bangladesh-hotel-analytics.vercel.app"><img align="right" src="https://img.shields.io/badge/Live_Demo_%E2%86%97-21262D?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Live Demo" /></a>
         <sub><code>Python</code> <code>Pandas</code> <code>TypeScript</code></sub>
       </p>
     </td>
@@ -41,20 +41,20 @@ CS student exploring AI & Data Science, building web apps and handy browser tool
   <tr>
     <td width="50%" valign="top">
       <p><code>03</code> &nbsp;<strong><a href="https://github.com/S4bbir/Tabio">Tabio</a></strong></p>
-      <p>Customizable new-tab shortcut launcher with quick links, themes, groups, instant search, layout controls &amp; backup.</p>
+      <p>Customizable new-tab shortcut launcher with quick links, themes, groups, instant search &amp; backup support.</p>
       <p>
-        <a href="https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech"><img align="right" src="https://img.shields.io/badge/Chrome_Store_%E2%86%97-161B22?style=flat-square&logo=googlechrome&logoColor=4285F4" alt="Chrome Store" /></a>
+        <a href="https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech"><img align="right" src="https://img.shields.io/badge/Chrome_Store_%E2%86%97-21262D?style=flat-square&logo=googlechrome&logoColor=4285F4" alt="Chrome Store" /></a>
         <sub><code>JavaScript</code> <code>HTML</code> <code>CSS</code></sub>
       </p>
     </td>
     <td width="50%" valign="top">
       <p>
-        <a href="https://www.supportkori.com/s4bbir"><img align="right" src="https://img.shields.io/badge/Sponsor-161B22?style=flat-square&logo=githubsponsors&logoColor=EA4AAA" alt="Sponsor" /></a>
+        <a href="https://www.supportkori.com/s4bbir"><img align="right" src="https://img.shields.io/badge/Sponsor-21262D?style=flat-square&logo=githubsponsors&logoColor=EA4AAA" alt="Sponsor" /></a>
         <code>04</code> &nbsp;<strong><a href="https://github.com/S4bbir/GMatrix">GMatrix</a></strong>
       </p>
-      <p>Lightweight control centre for ASUS gaming laptops in Rust — performance modes, fan curves, GPU switching, Aura lighting &amp; macros.</p>
+      <p>Control centre for ASUS gaming laptops in Rust — power modes, fan curves, GPU switching &amp; Aura lighting.</p>
       <p>
-        <a href="https://github.com/S4bbir/GMatrix"><img align="right" src="https://img.shields.io/badge/GitHub_%E2%86%97-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="Repository" /></a>
+        <a href="https://github.com/S4bbir/GMatrix"><img align="right" src="https://img.shields.io/badge/GitHub_%E2%86%97-21262D?style=flat-square&logo=github&logoColor=E6EDF3" alt="Repository" /></a>
         <sub><code>Rust</code> <code>Windows</code> <code>Hardware</code></sub>
       </p>
     </td>
