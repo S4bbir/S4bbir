@@ -22,29 +22,35 @@ Building data pipelines, Rust utilities, and minimal web tools — exploring AI 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><code>01</code> &nbsp;<strong><a href="https://github.com/S4bbir/GMatrix">GMatrix</a></strong></p>
+      <p>
+        <a href="https://www.supportkori.com/s4bbir"><img align="right" src="./assets/buttons/v3-sponsor.svg" alt="Sponsor" /></a>
+        <code>01</code> &nbsp;<strong><a href="https://github.com/S4bbir/GMatrix">GMatrix</a></strong>
+      </p>
       <p>Control centre for ASUS gaming laptops in Rust — power modes, fan curves, GPU switching &amp; Aura lighting.</p>
       <p>
-        <a href="https://github.com/S4bbir/GMatrix"><img align="right" src="./assets/buttons/v2-github.svg" alt="GitHub" /></a><a href="https://www.supportkori.com/s4bbir"><img align="right" src="./assets/buttons/v2-sponsor.svg" alt="Sponsor" /></a>
+        <a href="https://github.com/S4bbir/GMatrix"><img align="right" src="./assets/buttons/v2-github.svg" alt="GitHub" /></a>
         <sub><code>Rust</code> <code>Windows</code> <code>Hardware</code></sub>
       </p>
     </td>
     <td width="50%" valign="top">
-      <p><code>02</code> &nbsp;<strong><a href="https://github.com/S4bbir/bangladesh-hotel-bookings-pds">Bangladesh Hotel Analytics</a></strong></p>
-      <p>End-to-end data science analysis and interactive TypeScript dashboard for Bangladesh hotel bookings.</p>
       <p>
-        <a href="https://bangladesh-hotel-analytics.vercel.app"><img align="right" src="./assets/buttons/v2-vercel-demo.svg" alt="Live Demo" /></a>
-        <sub><code>Python</code> <code>Pandas</code> <code>TypeScript</code></sub>
+        <a href="https://www.supportkori.com/s4bbir"><img align="right" src="./assets/buttons/v3-sponsor.svg" alt="Sponsor" /></a>
+        <code>02</code> &nbsp;<strong><a href="https://github.com/S4bbir/Tabio">Tabio</a></strong>
+      </p>
+      <p>Customizable new-tab shortcut launcher with quick links, themes, groups, instant search &amp; backup support.</p>
+      <p>
+        <a href="https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech"><img align="right" src="./assets/buttons/v2-chrome-store.svg" alt="Chrome Store" /></a>
+        <sub><code>JavaScript</code> <code>HTML</code> <code>CSS</code></sub>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p><code>03</code> &nbsp;<strong><a href="https://github.com/S4bbir/Tabio">Tabio</a></strong></p>
-      <p>Customizable new-tab shortcut launcher with quick links, themes, groups, instant search &amp; backup support.</p>
+      <p><code>03</code> &nbsp;<strong><a href="https://github.com/S4bbir/bangladesh-hotel-bookings-pds">Bangladesh Hotel Analytics</a></strong></p>
+      <p>End-to-end data science analysis and interactive TypeScript dashboard for Bangladesh hotel bookings.</p>
       <p>
-        <a href="https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech"><img align="right" src="./assets/buttons/v2-chrome-store.svg" alt="Chrome Store" /></a><a href="https://www.supportkori.com/s4bbir"><img align="right" src="./assets/buttons/v2-sponsor.svg" alt="Sponsor" /></a>
-        <sub><code>JavaScript</code> <code>HTML</code> <code>CSS</code></sub>
+        <a href="https://bangladesh-hotel-analytics.vercel.app"><img align="right" src="./assets/buttons/v2-vercel-demo.svg" alt="Live Demo" /></a>
+        <sub><code>Python</code> <code>Pandas</code> <code>TypeScript</code></sub>
       </p>
     </td>
     <td width="50%" valign="top">
