@@ -95,8 +95,8 @@ Building data pipelines, Rust utilities, and minimal web tools — exploring AI 
     <td width="360" valign="top">
       <p><img src="./assets/live.svg" alt="LIVE" valign="middle" /> &nbsp;<strong>Currently Working On</strong></p>
       <!-- CURRENTLY_WORKING:START -->
-      <p><strong>GMatrix</strong><br /><a href="https://github.com/S4bbir/GMatrix"><img align="right" src="https://img.shields.io/badge/GitHub_%E2%86%97-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="GitHub" /></a><sub><code>Rust</code> · Dec 26</sub></p>
-      <p><strong>Tabio</strong><br /><a href="https://github.com/S4bbir/Tabio"><img align="right" src="https://img.shields.io/badge/GitHub_%E2%86%97-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="GitHub" /></a><sub><code>JavaScript</code> · Dec 25</sub></p>
+      <p><strong>GMatrix</strong><br /><a href="https://github.com/S4bbir/GMatrix"><img align="right" src="./assets/buttons/github.svg" alt="GitHub" /></a><sub><code>Rust</code> · Dec 26</sub></p>
+      <p><strong>Tabio</strong><br /><a href="https://github.com/S4bbir/Tabio"><img align="right" src="./assets/buttons/github.svg" alt="GitHub" /></a><sub><code>JavaScript</code> · Dec 25</sub></p>
       <!-- CURRENTLY_WORKING:END -->
     </td>
   </tr>
