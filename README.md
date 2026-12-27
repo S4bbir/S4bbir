@@ -48,10 +48,13 @@ CS student exploring AI & Data Science, building web apps and handy browser tool
       </p>
     </td>
     <td width="50%" valign="top">
-      <p><code>04</code> &nbsp;<strong><a href="https://github.com/S4bbir/G-Matrix">G-Matrix</a></strong></p>
+      <p>
+        <a href="https://www.supportkori.com/s4bbir"><img align="right" src="https://img.shields.io/badge/Sponsor-161B22?style=flat-square&logo=githubsponsors&logoColor=EA4AAA" alt="Sponsor" /></a>
+        <code>04</code> &nbsp;<strong><a href="https://github.com/S4bbir/GMatrix">GMatrix</a></strong>
+      </p>
       <p>Lightweight control centre for ASUS gaming laptops in Rust — performance modes, fan curves, GPU switching, Aura lighting &amp; macros.</p>
       <p>
-        <a href="https://github.com/S4bbir/G-Matrix"><img align="right" src="https://img.shields.io/badge/GitHub_%E2%86%97-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="Repository" /></a>
+        <a href="https://github.com/S4bbir/GMatrix"><img align="right" src="https://img.shields.io/badge/GitHub_%E2%86%97-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="Repository" /></a>
         <sub><code>Rust</code> <code>Windows</code> <code>Hardware</code></sub>
       </p>
     </td>
