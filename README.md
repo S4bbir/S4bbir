@@ -25,7 +25,7 @@ Building data pipelines, Rust utilities, and minimal web tools — exploring AI 
       <p><code>01</code> &nbsp;<strong><a href="https://github.com/S4bbir/Weather-Data-Processing-Project">Weather Data Processing</a></strong></p>
       <p>End-to-end weather &amp; air quality analytics pipeline across 12 cities, built with Microsoft Fabric, Python &amp; SQL.</p>
       <p>
-        <a href="https://s4bbir.github.io/Weather-Data-Processing-Project/"><img align="right" src="./assets/buttons/live-demo.svg" alt="Live Demo" /></a>
+        <a href="https://s4bbir.github.io/Weather-Data-Processing-Project/"><img align="right" src="./assets/buttons/v2-live-demo.svg" alt="Live Demo" /></a>
         <sub><code>Python</code> <code>SQL</code> <code>Fabric</code></sub>
       </p>
     </td>
@@ -33,31 +33,25 @@ Building data pipelines, Rust utilities, and minimal web tools — exploring AI 
       <p><code>02</code> &nbsp;<strong><a href="https://github.com/S4bbir/bangladesh-hotel-bookings-pds">Bangladesh Hotel Analytics</a></strong></p>
       <p>End-to-end data science analysis and interactive TypeScript dashboard for Bangladesh hotel bookings.</p>
       <p>
-        <a href="https://bangladesh-hotel-analytics.vercel.app"><img align="right" src="./assets/buttons/vercel-demo.svg" alt="Live Demo" /></a>
+        <a href="https://bangladesh-hotel-analytics.vercel.app"><img align="right" src="./assets/buttons/v2-vercel-demo.svg" alt="Live Demo" /></a>
         <sub><code>Python</code> <code>Pandas</code> <code>TypeScript</code></sub>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p>
-        <a href="https://www.supportkori.com/s4bbir"><img align="right" src="./assets/buttons/sponsor.svg" alt="Sponsor" /></a>
-        <code>03</code> &nbsp;<strong><a href="https://github.com/S4bbir/Tabio">Tabio</a></strong>
-      </p>
+      <p><code>03</code> &nbsp;<strong><a href="https://github.com/S4bbir/Tabio">Tabio</a></strong></p>
       <p>Customizable new-tab shortcut launcher with quick links, themes, groups, instant search &amp; backup support.</p>
       <p>
-        <a href="https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech"><img align="right" src="./assets/buttons/chrome-store.svg" alt="Chrome Store" /></a>
+        <a href="https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech"><img align="right" src="./assets/buttons/v2-chrome-store.svg" alt="Chrome Store" /></a><a href="https://www.supportkori.com/s4bbir"><img align="right" src="./assets/buttons/v2-sponsor.svg" alt="Sponsor" /></a>
         <sub><code>JavaScript</code> <code>HTML</code> <code>CSS</code></sub>
       </p>
     </td>
     <td width="50%" valign="top">
-      <p>
-        <a href="https://www.supportkori.com/s4bbir"><img align="right" src="./assets/buttons/sponsor.svg" alt="Sponsor" /></a>
-        <code>04</code> &nbsp;<strong><a href="https://github.com/S4bbir/GMatrix">GMatrix</a></strong>
-      </p>
+      <p><code>04</code> &nbsp;<strong><a href="https://github.com/S4bbir/GMatrix">GMatrix</a></strong></p>
       <p>Control centre for ASUS gaming laptops in Rust — power modes, fan curves, GPU switching &amp; Aura lighting.</p>
       <p>
-        <a href="https://github.com/S4bbir/GMatrix"><img align="right" src="./assets/buttons/github.svg" alt="GitHub" /></a>
+        <a href="https://github.com/S4bbir/GMatrix"><img align="right" src="./assets/buttons/v2-github.svg" alt="GitHub" /></a><a href="https://www.supportkori.com/s4bbir"><img align="right" src="./assets/buttons/v2-sponsor.svg" alt="Sponsor" /></a>
         <sub><code>Rust</code> <code>Windows</code> <code>Hardware</code></sub>
       </p>
     </td>
@@ -95,8 +89,8 @@ Building data pipelines, Rust utilities, and minimal web tools — exploring AI 
     <td width="360" valign="top">
       <p><img src="./assets/live.svg" alt="LIVE" valign="middle" /> &nbsp;<strong>Currently Working On</strong></p>
       <!-- CURRENTLY_WORKING:START -->
-      <p><strong>GMatrix</strong><br /><a href="https://github.com/S4bbir/GMatrix"><img align="right" src="./assets/buttons/github.svg" alt="GitHub" /></a><sub><code>Rust</code> · Dec 26</sub></p>
-      <p><strong>Tabio</strong><br /><a href="https://github.com/S4bbir/Tabio"><img align="right" src="./assets/buttons/github.svg" alt="GitHub" /></a><sub><code>JavaScript</code> · Dec 25</sub></p>
+      <p><strong>GMatrix</strong><br /><a href="https://github.com/S4bbir/GMatrix"><img align="right" src="./assets/buttons/v2-github.svg" alt="GitHub" /></a><sub><code>Rust</code> · Dec 26</sub></p>
+      <p><strong>Tabio</strong><br /><a href="https://github.com/S4bbir/Tabio"><img align="right" src="./assets/buttons/v2-github.svg" alt="GitHub" /></a><sub><code>JavaScript</code> · Dec 25</sub></p>
       <!-- CURRENTLY_WORKING:END -->
     </td>
   </tr>
