@@ -40,7 +40,10 @@ CS student exploring AI & Data Science, building web apps and handy browser tool
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p><code>03</code> &nbsp;<strong><a href="https://github.com/S4bbir/Tabio">Tabio</a></strong></p>
+      <p>
+        <a href="https://www.supportkori.com/s4bbir"><img align="right" src="./assets/buttons/sponsor.svg" alt="Sponsor" /></a>
+        <code>03</code> &nbsp;<strong><a href="https://github.com/S4bbir/Tabio">Tabio</a></strong>
+      </p>
       <p>Customizable new-tab shortcut launcher with quick links, themes, groups, instant search &amp; backup support.</p>
       <p>
         <a href="https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech"><img align="right" src="./assets/buttons/chrome-store.svg" alt="Chrome Store" /></a>
