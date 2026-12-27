@@ -1,0 +1,36 @@
+<svg width="420" height="154" viewBox="0 0 420 154" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g-03" cx="0%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#F7DF1E" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="418.5" height="152.5" rx="12" fill="#0D1117" stroke="#262C36" stroke-width="1.2" />
+  <rect x="1" y="1" width="418" height="152" rx="12" fill="url(#g-03)" />
+
+  <!-- Top Row: Index + Accent Dot + Title -->
+  <circle cx="27" cy="29.5" r="3.5" fill="#F7DF1E" />
+  <text x="38" y="33.5" fill="#7D8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">03</text>
+  <text x="60" y="34" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="-0.01em">Tabio</text>
+
+
+  <!-- Description (exact 2 lines) -->
+  <text x="22" y="66" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Customizable new-tab shortcut launcher with quick</text>
+  <text x="22" y="85" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">links, themes, groups, instant search &amp; backup.</text>
+
+  <!-- Subtle Hairline Divider -->
+  <line x1="22" y1="102" x2="398" y2="102" stroke="#161B22" stroke-width="1" />
+
+  <!-- Tags (Bottom-Left) -->
+  <rect x="22" y="114" width="81" height="21" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <text x="62.5" y="128" text-anchor="middle" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">JavaScript</text>
+  <rect x="109.0" y="114" width="42" height="21" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <text x="130.0" y="128" text-anchor="middle" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">HTML</text>
+  <rect x="157.0" y="114" width="36" height="21" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <text x="174.8" y="128" text-anchor="middle" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">CSS</text>
+
+  <!-- Action Pill (Bottom-Right) -->
+  <rect x="283.6" y="113" width="114.4" height="23" rx="6" fill="#21262D" stroke="#30363D" stroke-width="1" />
+  <text x="340.8" y="128" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Chrome Store ↗</text>
+</svg>
