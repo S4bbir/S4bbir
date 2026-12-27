@@ -28,7 +28,7 @@ Building data pipelines, Rust utilities, and minimal web tools — exploring AI 
       </p>
       <p>Control centre for ASUS gaming laptops in Rust — power modes, fan curves, GPU switching &amp; Aura lighting.</p>
       <p>
-        <a href="https://github.com/S4bbir/GMatrix"><img align="right" src="./assets/buttons/v2-github.svg" alt="GitHub" /></a>
+        <a href="https://s4bbir.github.io/GMatrix/"><img align="right" src="./assets/buttons/v2-live-demo.svg" alt="Live Demo" /></a>
         <sub><code>Rust</code> <code>Windows</code> <code>Hardware</code></sub>
       </p>
     </td>
@@ -95,7 +95,7 @@ Building data pipelines, Rust utilities, and minimal web tools — exploring AI 
     <td width="360" valign="top">
       <p><img src="./assets/live.svg" alt="LIVE" valign="middle" /> &nbsp;<strong>Currently Working On</strong></p>
       <!-- CURRENTLY_WORKING:START -->
-      <p><strong>GMatrix</strong><br /><a href="https://github.com/S4bbir/GMatrix"><img align="right" src="./assets/buttons/v2-github.svg" alt="GitHub" /></a><sub><code>Rust</code> · Dec 27</sub></p>
+      <p><strong>GMatrix</strong><br /><a href="https://s4bbir.github.io/GMatrix/"><img align="right" src="./assets/buttons/v2-live-demo.svg" alt="Live Demo" /></a><sub><code>Rust</code> · Dec 27</sub></p>
       <p><strong>Tabio</strong><br /><a href="https://github.com/S4bbir/Tabio"><img align="right" src="./assets/buttons/v2-github.svg" alt="GitHub" /></a><sub><code>JavaScript</code> · Dec 27</sub></p>
       <!-- CURRENTLY_WORKING:END -->
     </td>
