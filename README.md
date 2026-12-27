@@ -19,29 +19,47 @@ CS student exploring AI & Data Science, building web apps and handy browser tool
 
 ### `01` · Selected Work
 
-> **`01`** &nbsp; [**Weather Data Processing**](https://github.com/S4bbir/Weather-Data-Processing-Project) &nbsp;·&nbsp; `Python` `SQL` `Fabric`
->
-> End-to-end weather & air quality analytics pipeline across 12 cities, built with Microsoft Fabric, Python & SQL.
->
-> [![Live Demo](https://img.shields.io/badge/Live_Demo_%E2%86%97-21262D?style=flat-square&logo=github&logoColor=E6EDF3)](https://s4bbir.github.io/Weather-Data-Processing-Project/) [![Source](https://img.shields.io/badge/Source-161B22?style=flat-square&logo=github&logoColor=8B949E)](https://github.com/S4bbir/Weather-Data-Processing-Project)
-
-> **`02`** &nbsp; [**Bangladesh Hotel Analytics**](https://github.com/S4bbir/bangladesh-hotel-bookings-pds) &nbsp;·&nbsp; `Python` `Pandas` `TypeScript`
->
-> End-to-end data science analysis and interactive TypeScript dashboard for Bangladesh hotel bookings.
->
-> [![Live Demo](https://img.shields.io/badge/Live_Demo_%E2%86%97-21262D?style=flat-square&logo=vercel&logoColor=FFFFFF)](https://bangladesh-hotel-analytics.vercel.app) [![Source](https://img.shields.io/badge/Source-161B22?style=flat-square&logo=github&logoColor=8B949E)](https://github.com/S4bbir/bangladesh-hotel-bookings-pds)
-
-> **`03`** &nbsp; [**Tabio**](https://github.com/S4bbir/Tabio) &nbsp;·&nbsp; `JavaScript` `HTML` `CSS`
->
-> Customizable new-tab shortcut launcher with quick links, themes, groups, instant search & backup support.
->
-> [![Chrome Store](https://img.shields.io/badge/Chrome_Store_%E2%86%97-21262D?style=flat-square&logo=googlechrome&logoColor=4285F4)](https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech) [![Source](https://img.shields.io/badge/Source-161B22?style=flat-square&logo=github&logoColor=8B949E)](https://github.com/S4bbir/Tabio)
-
-> **`04`** &nbsp; [**GMatrix**](https://github.com/S4bbir/GMatrix) &nbsp;·&nbsp; `Rust` `Windows` `Hardware`
->
-> Control centre for ASUS gaming laptops in Rust — power modes, fan curves, GPU switching & Aura lighting.
->
-> [![GitHub](https://img.shields.io/badge/GitHub_%E2%86%97-21262D?style=flat-square&logo=github&logoColor=E6EDF3)](https://github.com/S4bbir/GMatrix) [![Sponsor](https://img.shields.io/badge/Sponsor-21262D?style=flat-square&logo=githubsponsors&logoColor=EA4AAA)](https://www.supportkori.com/s4bbir)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>01</code> &nbsp;<strong><a href="https://github.com/S4bbir/Weather-Data-Processing-Project">Weather Data Processing</a></strong></p>
+      <p>End-to-end weather &amp; air quality analytics pipeline across 12 cities, built with Microsoft Fabric, Python &amp; SQL.</p>
+      <p>
+        <a href="https://s4bbir.github.io/Weather-Data-Processing-Project/"><img align="right" src="./assets/buttons/live-demo.svg" alt="Live Demo" /></a>
+        <sub><code>Python</code> <code>SQL</code> <code>Fabric</code></sub>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p><code>02</code> &nbsp;<strong><a href="https://github.com/S4bbir/bangladesh-hotel-bookings-pds">Bangladesh Hotel Analytics</a></strong></p>
+      <p>End-to-end data science analysis and interactive TypeScript dashboard for Bangladesh hotel bookings.</p>
+      <p>
+        <a href="https://bangladesh-hotel-analytics.vercel.app"><img align="right" src="./assets/buttons/vercel-demo.svg" alt="Live Demo" /></a>
+        <sub><code>Python</code> <code>Pandas</code> <code>TypeScript</code></sub>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>03</code> &nbsp;<strong><a href="https://github.com/S4bbir/Tabio">Tabio</a></strong></p>
+      <p>Customizable new-tab shortcut launcher with quick links, themes, groups, instant search &amp; backup support.</p>
+      <p>
+        <a href="https://chromewebstore.google.com/detail/tabio/kfkppiongobnnhhiddjdkbifplgjgech"><img align="right" src="./assets/buttons/chrome-store.svg" alt="Chrome Store" /></a>
+        <sub><code>JavaScript</code> <code>HTML</code> <code>CSS</code></sub>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <a href="https://www.supportkori.com/s4bbir"><img align="right" src="./assets/buttons/sponsor.svg" alt="Sponsor" /></a>
+        <code>04</code> &nbsp;<strong><a href="https://github.com/S4bbir/GMatrix">GMatrix</a></strong>
+      </p>
+      <p>Control centre for ASUS gaming laptops in Rust — power modes, fan curves, GPU switching &amp; Aura lighting.</p>
+      <p>
+        <a href="https://github.com/S4bbir/GMatrix"><img align="right" src="./assets/buttons/github.svg" alt="GitHub" /></a>
+        <sub><code>Rust</code> <code>Windows</code> <code>Hardware</code></sub>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
