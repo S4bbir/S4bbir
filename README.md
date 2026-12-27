@@ -22,11 +22,11 @@ Building data pipelines, Rust utilities, and minimal web tools — exploring AI 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><code>01</code> &nbsp;<strong><a href="https://github.com/S4bbir/Weather-Data-Processing-Project">Weather Data Processing</a></strong></p>
-      <p>End-to-end weather &amp; air quality analytics pipeline across 12 cities, built with Microsoft Fabric, Python &amp; SQL.</p>
+      <p><code>01</code> &nbsp;<strong><a href="https://github.com/S4bbir/GMatrix">GMatrix</a></strong></p>
+      <p>Control centre for ASUS gaming laptops in Rust — power modes, fan curves, GPU switching &amp; Aura lighting.</p>
       <p>
-        <a href="https://s4bbir.github.io/Weather-Data-Processing-Project/"><img align="right" src="./assets/buttons/v2-live-demo.svg" alt="Live Demo" /></a>
-        <sub><code>Python</code> <code>SQL</code> <code>Fabric</code></sub>
+        <a href="https://github.com/S4bbir/GMatrix"><img align="right" src="./assets/buttons/v2-github.svg" alt="GitHub" /></a><a href="https://www.supportkori.com/s4bbir"><img align="right" src="./assets/buttons/v2-sponsor.svg" alt="Sponsor" /></a>
+        <sub><code>Rust</code> <code>Windows</code> <code>Hardware</code></sub>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -48,11 +48,11 @@ Building data pipelines, Rust utilities, and minimal web tools — exploring AI 
       </p>
     </td>
     <td width="50%" valign="top">
-      <p><code>04</code> &nbsp;<strong><a href="https://github.com/S4bbir/GMatrix">GMatrix</a></strong></p>
-      <p>Control centre for ASUS gaming laptops in Rust — power modes, fan curves, GPU switching &amp; Aura lighting.</p>
+      <p><code>04</code> &nbsp;<strong><a href="https://github.com/S4bbir/Weather-Data-Processing-Project">Weather Data Processing</a></strong></p>
+      <p>End-to-end weather &amp; air quality analytics pipeline across 12 cities, built with Microsoft Fabric, Python &amp; SQL.</p>
       <p>
-        <a href="https://github.com/S4bbir/GMatrix"><img align="right" src="./assets/buttons/v2-github.svg" alt="GitHub" /></a><a href="https://www.supportkori.com/s4bbir"><img align="right" src="./assets/buttons/v2-sponsor.svg" alt="Sponsor" /></a>
-        <sub><code>Rust</code> <code>Windows</code> <code>Hardware</code></sub>
+        <a href="https://s4bbir.github.io/Weather-Data-Processing-Project/"><img align="right" src="./assets/buttons/v2-live-demo.svg" alt="Live Demo" /></a>
+        <sub><code>Python</code> <code>SQL</code> <code>Fabric</code></sub>
       </p>
     </td>
   </tr>
